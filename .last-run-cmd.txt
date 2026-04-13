@@ -1,0 +1,1 @@
+npx playwright test tests/product-partial-search.spec.ts --project=chromium --headed
